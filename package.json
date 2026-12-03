@@ -1,0 +1,23 @@
+{
+  "name": "pixelforge",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "Free, privacy-first, zero-upload batch image compressor, converter (WebP/JPG/PNG/AVIF), resizer, and EXIF metadata stripper running 100% in your browser.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "build:gh-pages": "tsc --noEmit && vite build --base=/pixelforge/",
+    "preview": "vite preview --host 127.0.0.1 --port 4176",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "jszip": "^3.10.2"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  }
+}
